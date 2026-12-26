@@ -1,0 +1,38 @@
+{
+  "dataset_shape": [
+    3000,
+    14
+  ],
+  "best_params": {
+    "gbr__learning_rate": 0.07,
+    "gbr__max_depth": 4,
+    "gbr__n_estimators": 350,
+    "gbr__subsample": 0.85
+  },
+  "cv_best_r2": 0.98081,
+  "baseline_gbr_metrics": {
+    "rmse": 1.0256,
+    "mae": 0.597,
+    "mape_pct": 11.16,
+    "r2": 0.97213
+  },
+  "huber_gbr_metrics": {
+    "rmse": 1.3425,
+    "mae": 0.514,
+    "mape_pct": 7.77,
+    "r2": 0.95225
+  },
+  "tuned_gbr_metrics": {
+    "rmse": 0.8314,
+    "mae": 0.4199,
+    "mape_pct": 6.99,
+    "r2": 0.98169
+  },
+  "top_5_features": [
+    "car_age",
+    "brand_Audi",
+    "km_driven",
+    "brand_Maruti",
+    "brand_Toyota"
+  ]
+}
